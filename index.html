@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pavitra Anjinappa | ECE Engineer & Full Stack Developer</title>
+<meta name="description" content="Portfolio of Pavitra Anjinappa, an Electronics and Communication Engineer with skills in Full Stack Development, Embedded Systems, IoT and VLSI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04060f;--bg2:#0a1030;--blue:#2f8bff;--purple:#9d4dff;--text:#f4f6ff;--muted:#a8b0cc;--glass:rgba(14,20,50,.6);--line:rgba(47,139,255,.28);--grad:linear-gradient(90deg,#2f8bff,#9d4dff);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 600px at 80% -10%,rgba(157,77,255,.18),transparent),radial-gradient(900px 600px at 0 20%,rgba(47,139,255,.14),transparent),var(--bg);color:var(--text);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+#loader{position:fixed;inset:0;background:var(--bg);display:grid;place-items:center;z-index:99;transition:opacity .5s}
+#loader.off{opacity:0;pointer-events:none}
+#loader i{width:46px;height:46px;border-radius:50%;border:3px solid var(--line);border-top-color:var(--purple);animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:env(safe-area-inset-top,0px) 0 0;background:rgba(4,6,15,.78);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{max-width:1180px;margin:auto;padding:14px 24px;display:flex;align-items:center;gap:24px;justify-content:space-between}
+.logo{font-weight:700;font-size:1.15rem;text-decoration:none}
+.links{display:flex;gap:22px;align-items:center;list-style:none;margin:0;padding:0}
+.links a{text-decoration:none;color:var(--muted);font-size:.95rem;transition:color .2s}
+.links a:hover,.links a.on{color:var(--text)}
+.btn{display:inline-block;padding:12px 24px;border-radius:999px;background:var(--grad);color:#fff!important;text-decoration:none;font-weight:600;border:0;cursor:pointer;font:inherit;font-weight:600;box-shadow:0 0 22px rgba(79,110,255,.35);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 34px rgba(157,77,255,.55)}
+.btn.ghost{background:transparent;border:1px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--blue);box-shadow:0 0 20px rgba(47,139,255,.3)}
+.btn.sm{padding:8px 18px}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 12px;font:inherit}
+section{max-width:1180px;margin:auto;padding:96px 24px}
+h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:0 0 12px;letter-spacing:-.02em}
+h2::after{content:"";display:block;width:64px;height:3px;background:var(--grad);margin-top:12px;border-radius:3px}
+.lead{color:var(--muted);max-width:68ch}
+.card{background:var(--glass);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:26px;transition:border-color .25s,box-shadow .25s,transform .25s}
+.card:hover{border-color:rgba(157,77,255,.6);box-shadow:0 0 30px rgba(79,110,255,.18);transform:translateY(-4px)}
+.grid{display:grid;gap:22px;margin-top:36px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+#home{min-height:100vh;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding-top:130px;position:relative}
+.trace{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.55;pointer-events:none}
+.trace path{fill:none;stroke:var(--blue);stroke-width:1.2;stroke-dasharray:6 14;animation:flow 6s linear infinite}
+.trace path:nth-child(even){stroke:var(--purple);animation-duration:9s}
+.trace circle{fill:var(--purple)}
+@keyframes flow{to{stroke-dashoffset:-200}}
+.hi{color:var(--muted);margin:0}
+h1{font-size:clamp(2.6rem,7vw,4.8rem);line-height:1.05;margin:8px 0 14px;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:1.15rem;min-height:1.8em;color:#cfd8ff}
+.role b{border-right:2px solid var(--blue);padding-right:3px;animation:blink 1s steps(1) infinite;font-weight:500}
+@keyframes blink{50%{border-color:transparent}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 20px}
+.soc{display:flex;gap:12px}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);transition:.2s}
+.soc a:hover{border-color:var(--purple);box-shadow:0 0 18px rgba(157,77,255,.5)}
+.soc svg{width:20px;height:20px;fill:currentColor}
+.ring{width:min(340px,80%);aspect-ratio:1;margin:auto;border-radius:50%;padding:5px;background:var(--grad);box-shadow:0 0 60px rgba(79,110,255,.45),0 0 120px rgba(157,77,255,.25)}
+.ring div{width:100%;height:100%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#18235a,#070b20);display:grid;place-items:center;font-size:5rem;font-weight:700;overflow:hidden}
+.ring img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.tl{border-left:2px solid var(--line);margin:36px 0 0 14px;padding-left:30px;position:relative}
+.tl::before{content:"";position:absolute;left:-9px;top:28px;width:16px;height:16px;border-radius:50%;background:var(--grad);box-shadow:0 0 14px var(--purple)}
+.card h3{margin:0 0 6px;font-size:1.2rem}
+.muted{color:var(--muted)}
+.tag{display:inline-block;padding:4px 12px;margin:4px 6px 0 0;border-radius:999px;font-size:.85rem;background:rgba(47,139,255,.1);border:1px solid var(--line)}
+.skill{position:relative;overflow:hidden}
+.skill::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:var(--grad)}
+.skill .tag:hover{border-color:var(--purple);background:rgba(157,77,255,.18)}
+.ic{font-size:1.8rem;display:block;margin-bottom:10px}
+ul.ck{list-style:none;padding:0;margin:14px 0 0}
+ul.ck li{padding-left:24px;position:relative;margin:7px 0;color:#d5dbf5}
+ul.ck li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;background:var(--grad)}
+.proj{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.shot{position:relative;height:200px;overflow:hidden;background:#0a1030}
+.shot img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.proj:hover .shot img{transform:scale(1.07)}
+.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(47,139,255,.14),rgba(157,77,255,.18))}
+.chips{display:none}
+.proj .body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.more{display:none;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.proj.open .more{display:block}
+.note{font-size:.85rem;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+form{display:grid;gap:14px}
+label{font-size:.9rem;color:var(--muted)}
+input,textarea{width:100%;margin-top:6px;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(4,6,15,.6);color:var(--text);font:inherit}
+input:focus,textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(47,139,255,.2)}
+.err{color:#ff8a9b;font-size:.82rem;min-height:1em;display:block}
+#status{min-height:1.4em}
+.info p{margin:0 0 16px}.info small{display:block;color:var(--muted)}
+footer{border-top:1px solid var(--line);text-align:center;padding:40px 24px calc(40px + env(safe-area-inset-bottom,0px));color:var(--muted)}
+footer .soc{justify-content:center;margin:16px 0}
+#top{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;border:0;background:var(--grad);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 0 20px rgba(157,77,255,.5)}
+#top.on{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:860px){
+ #home,.contact{grid-template-columns:1fr}
+ #home{padding-top:110px}.ring{order:-1;width:220px}
+ #menu{display:block}
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;padding:16px 24px 22px;background:rgba(4,6,15,.97);border-bottom:1px solid var(--line);gap:14px}
+ .links.open{display:flex}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+
+/* ===== Version 2: living background, glowing ring, moving pictures ===== */
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes rot{to{--a:360deg}}
+.ring{background:conic-gradient(from var(--a),#2f8bff,#9d4dff,#2f8bff);animation:rot 7s linear infinite}
+#fx{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none}
+#glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(circle,rgba(157,77,255,.16),rgba(47,139,255,.07) 45%,transparent 70%);z-index:-1;pointer-events:none}
+@media(hover:none){#glow{display:none}}
+.proj{transform-style:preserve-3d;will-change:transform}
+.shot{height:240px}
+.shot .pl{position:absolute;inset:-6%;transform:translate(calc(var(--px,0)*20px),calc(var(--py,0)*20px));transition:transform .2s ease-out}
+.shot img{animation:kb 16s ease-in-out infinite alternate}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.14) translate(-2%,-2%)}}
+.proj:hover .shot img{transform:none;animation-duration:8s}
+.shot::after{background:linear-gradient(180deg,rgba(4,6,15,0) 35%,rgba(4,6,15,.9)),linear-gradient(135deg,rgba(47,139,255,.16),rgba(157,77,255,.2))}
+.scan{position:absolute;left:0;right:0;height:70px;top:-70px;background:linear-gradient(180deg,transparent,rgba(79,140,255,.35),transparent);z-index:2;animation:scan 5s linear infinite}
+@keyframes scan{to{top:100%}}
+.chips{position:absolute;left:14px;right:14px;bottom:12px;display:flex;flex-wrap:wrap;gap:8px;z-index:3}
+.fl{font-size:.75rem;padding:4px 10px;border-radius:999px;background:rgba(4,6,15,.68);backdrop-filter:blur(6px);border:1px solid var(--line);animation:bob 3.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.proj.open .more{animation:rise .4s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.mq{overflow:hidden;border-block:1px solid var(--line);background:rgba(10,16,48,.5);padding:14px 0}
+.mqi{display:flex;gap:46px;width:max-content;animation:mq 45s linear infinite}
+.mqi span{color:var(--muted);white-space:nowrap}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ===== Matrix theme: neon green on black ===== */
+:root{--bg:#020503;--bg2:#04140c;--blue:#00ff9d;--purple:#b6ff3b;--text:#e8fff2;--muted:#8fb5a2;--glass:rgba(3,18,10,.7);--line:rgba(0,255,157,.26);--grad:linear-gradient(90deg,#00ff9d,#b6ff3b)}
+::selection{background:#00ff9d;color:#021008}
+body{background:radial-gradient(900px 600px at 85% -10%,rgba(182,255,59,.1),transparent),radial-gradient(900px 600px at 0 25%,rgba(0,255,157,.1),transparent),var(--bg)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:95;background:repeating-linear-gradient(0deg,rgba(0,0,0,.24) 0 1px,transparent 1px 3px),radial-gradient(transparent 55%,rgba(0,0,0,.6));opacity:.5}
+.role,.hi,.tag,.links a,.note,label,.fl,.mqi span,.btn,#boot,.info small,.err{font-family:"JetBrains Mono",ui-monospace,monospace}
+.links{gap:18px}.links a{font-size:.82rem}.btn{font-size:.85rem}.tag{font-size:.78rem}
+#loader{background:#020503}
+#boot{margin:0;padding:24px;font:500 .95rem/1.8 "JetBrains Mono",ui-monospace,monospace;color:#00ff9d;text-shadow:0 0 8px rgba(0,255,157,.6);max-width:92vw;white-space:pre-wrap}
+nav{background:rgba(2,5,3,.84)}
+.btn{color:#021008!important;box-shadow:0 0 22px rgba(0,255,157,.35)}
+.btn:hover{box-shadow:0 0 34px rgba(182,255,59,.55)}
+.btn.ghost{color:var(--text)!important}
+.btn.ghost:hover{border-color:#00ff9d;box-shadow:0 0 20px rgba(0,255,157,.3)}
+#top{color:#021008;box-shadow:0 0 20px rgba(0,255,157,.5)}
+.card:hover{border-color:rgba(0,255,157,.7);box-shadow:0 0 30px rgba(0,255,157,.2)}
+.soc a:hover{border-color:#00ff9d;box-shadow:0 0 18px rgba(0,255,157,.5)}
+.role{color:#b9ffd9}.role::before{content:"$ ";color:#00ff9d}.role b{border-color:#00ff9d}
+.hi::before{content:"> ";color:#00ff9d}
+ul.ck li{color:#cdeede}
+.tag{background:rgba(0,255,157,.08)}
+.skill .tag:hover{border-color:#b6ff3b;background:rgba(182,255,59,.16)}
+.tl::before{box-shadow:0 0 14px #00ff9d}
+.ring{background:conic-gradient(from var(--a),#00ff9d,#b6ff3b,#00ff9d);box-shadow:0 0 60px rgba(0,255,157,.4),0 0 120px rgba(182,255,59,.18)}
+.ring div{background:radial-gradient(circle at 30% 25%,#0b3a24,#020a06)}
+#avatar{position:relative}
+#avatar::after{content:"";position:absolute;left:0;right:0;height:46px;top:-46px;background:linear-gradient(180deg,transparent,rgba(0,255,157,.4),transparent);animation:scan 4s linear infinite;pointer-events:none}
+.shot{background:#04140c}
+.shot::after{background:linear-gradient(180deg,rgba(2,5,3,0) 35%,rgba(2,5,3,.9)),linear-gradient(135deg,rgba(0,255,157,.14),rgba(182,255,59,.12))}
+.scan{background:linear-gradient(180deg,transparent,rgba(0,255,157,.4),transparent)}
+.fl{background:rgba(2,5,3,.74)}
+.mq{background:rgba(0,40,22,.35)}
+input,textarea{background:rgba(2,5,3,.7)}
+input:focus,textarea:focus{border-color:#00ff9d;box-shadow:0 0 0 3px rgba(0,255,157,.2)}
+#glow{background:radial-gradient(circle,rgba(0,255,157,.14),rgba(0,255,157,.05) 45%,transparent 70%)}
+#fx{opacity:.34}
+h1{position:relative;filter:drop-shadow(0 0 14px rgba(0,255,157,.3))}
+h1::before,h1::after{content:attr(data-text);position:absolute;left:0;top:0;width:100%;background:none;clip-path:inset(0 0 100% 0)}
+h1::before{color:#b6ff3b;-webkit-text-fill-color:#b6ff3b;animation:gl1 4.2s infinite steps(1)}
+h1::after{color:#fff;-webkit-text-fill-color:#fff;animation:gl2 4.2s infinite steps(1)}
+@keyframes gl1{0%,90%,100%{clip-path:inset(0 0 100% 0);transform:none}91%{clip-path:inset(8% 0 62% 0);transform:translate(-5px,0)}93%{clip-path:inset(55% 0 18% 0);transform:translate(4px,0)}95%{clip-path:inset(30% 0 45% 0);transform:translate(-3px,0)}97%{clip-path:inset(76% 0 4% 0);transform:translate(3px,0)}}
+@keyframes gl2{0%,91%,100%{clip-path:inset(0 0 100% 0);transform:none}92%{clip-path:inset(40% 0 38% 0);transform:translate(5px,0)}94%{clip-path:inset(12% 0 70% 0);transform:translate(-4px,0)}96%{clip-path:inset(62% 0 14% 0);transform:translate(3px,0)}}
+#xh{position:fixed;left:0;top:0;width:30px;height:30px;margin:-15px 0 0 -15px;border:1.5px solid #00ff9d;border-radius:50%;pointer-events:none;z-index:98;transition:width .2s,height .2s,margin .2s,background .2s}
+#xh.big{width:56px;height:56px;margin:-28px 0 0 -28px;background:rgba(0,255,157,.12)}
+@media(hover:none){#xh{display:none}}
+#fx{opacity:1}
+</style>
+</head>
+<body>
+<div id="loader"><pre id="boot" aria-label="Loading"></pre></div>
+<canvas id="fx" aria-hidden="true"></canvas><div id="glow" aria-hidden="true"></div><div id="xh" aria-hidden="true"></div>
+<nav><div class="bar">
+ <a class="logo" href="#home">Pavitra<span style="color:var(--purple)">.</span></a>
+ <button id="menu" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+ <ul class="links" id="links">
+  <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+  <li><a class="btn sm" href="#contact">Hire Me</a></li>
+ </ul>
+</div></nav>
+
+<main>
+<section id="home">
+ <svg class="trace" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 140H220L270 190H520L560 150H900"/><path d="M0 540H180L240 480H430L470 520H760L810 470H1200"/><path d="M300 0V90L350 140V330"/><path d="M980 700V560L930 510V300L980 250H1200"/><circle cx="900" cy="150" r="5"/><circle cx="1200" cy="470" r="5"/><circle cx="350" cy="330" r="5"/><circle cx="1200" cy="250" r="5"/></svg>
+ 
+ <div>
+  <p class="hi">Hello, I’m</p>
+  <h1>Pavitra Anjinappa</h1>
+  <div class="role"><b id="typed"></b></div>
+  <p class="lead" style="margin-top:18px">An Electronics and Communication Engineering graduate passionate about combining hardware and software technologies to develop innovative solutions. Experienced in working with embedded systems, IoT, VLSI and full-stack development.</p>
+  <div class="cta">
+   <a class="btn" href="#" id="resume">Download Resume</a>
+   <a class="btn ghost" href="#projects">View My Projects</a>
+   <a class="btn ghost" href="#contact">Contact Me</a>
+  </div>
+  <div class="soc">
+   <a data-l="linkedin" href="https://www.linkedin.com/in/pavitra-anjinappa" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.6 4.75 6V21h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6V21h-4z"/></svg></a>
+   <a data-l="github" href="https://github.com/Pavitra-K06" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 00-3.64 22.4c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg></a>
+  </div>
+ </div>
+ <div class="ring"><div id="avatar" title="Profile photo">PA</div></div>
+</section>
+
+<div class="mq" aria-hidden="true"><div class="mqi" id="mq"></div></div>
+<section id="about" class="rv">
+ <h2>About Me</h2>
+ <p class="lead">I am an Electronics and Communication Engineering graduate with hands-on experience in VLSI, IoT, digital electronics, circuit design, sensor calibration and edge-case testing on embedded hardware systems.</p>
+ <p class="lead">I also have knowledge of full-stack development and modern web technologies.</p>
+ <p class="lead">I have a strong foundation in debugging, hardware design, microcontroller programming and software development. I am eager to apply my technical knowledge, develop practical skills and contribute to innovative projects.</p>
+ <div class="grid g4">
+  <div class="card"><span class="ic">📡</span><h3>Electronics and Communication Engineering</h3></div>
+  <div class="card"><span class="ic">💻</span><h3>Full Stack Development</h3></div>
+  <div class="card"><span class="ic">🤖</span><h3>Embedded Systems and IoT</h3></div>
+  <div class="card"><span class="ic">🔌</span><h3>Hardware and Circuit Design</h3></div>
+ </div>
+</section>
+
+<section id="education" class="rv">
+ <h2>Education</h2>
+ <div class="tl"><div class="card">
+  
+  <span class="ic">🎓</span><h3>Bachelor of Engineering</h3>
+  <p class="muted" style="margin:0">Electronics and Communication Engineering</p>
+  <ul class="ck">
+   <li>Institution: Shridevi Institute of Engineering</li>
+   <li>University: Visvesvaraya Technological University</li>
+   <li>Graduation year: 2026</li>
+   <li>CGPA: 8.3/10</li>
+  </ul>
+ </div></div>
+ <div class="grid g3" style="margin-top:22px;margin-left:14px"><div class="card"><span class="ic">📘</span><h3>S V N C PU College</h3><p class="muted" style="margin:0">Bellary, Karnataka · 2020 to 2022 · 76%</p></div><div class="card"><span class="ic">🏫</span><h3>S S V K High School</h3><p class="muted" style="margin:0">Bellary, Karnataka · 2020 · 86%</p></div></div>
+</section>
+
+<section id="skills" class="rv">
+ <h2>Technical Skills</h2>
+ <div class="grid g3" id="skillGrid"></div>
+</section>
+
+<section id="experience" class="rv">
+ <h2>Professional Experience</h2>
+ <div class="tl"><div class="card">
+  <h3>Full Stack Developer</h3>
+  <p class="muted" style="margin:0 0 10px">ShriTEK Innovations, Tumakuru</p><div><span class="tag">02 Feb 2026 to 15 May 2026</span><span class="tag">Offline internship</span><span class="tag">Full Stack Software Engineering</span></div>
+  <p style="margin:14px 0 0">Worked in the Full Stack Development domain, gaining practical exposure to web development technologies and software development practices.</p><a class="btn sm ghost" id="cert" href="#" style="margin-top:16px">View Internship Certificate</a>
+ </div></div>
+</section>
+
+<section id="services" class="rv">
+ <h2>What I Offer</h2>
+ <div class="grid g3">
+  <div class="card"><span class="ic">🛰️</span><h3>Embedded Systems Development</h3><ul class="ck"><li>Microcontroller-based applications</li><li>Embedded hardware integration</li><li>Sensor interfacing</li><li>Hardware debugging</li></ul></div>
+  <div class="card"><span class="ic">🌐</span><h3>Full Stack Development</h3><ul class="ck"><li>Responsive website development</li><li>Frontend with HTML, CSS, JavaScript and React.js</li><li>Backend with Node.js and REST APIs</li><li>Database integration using MongoDB and MySQL</li><li>Full-stack web applications</li><li>Interactive, user-friendly web apps</li></ul></div>
+  <div class="card"><span class="ic">🔧</span><h3>Hardware and Circuit Design</h3><ul class="ck"><li>Electronic circuit development</li><li>Digital electronics</li><li>Hardware testing</li><li>Circuit debugging</li></ul></div>
+ </div>
+</section>
+
+<section id="projects" class="rv">
+ <h2>Featured Projects</h2>
+ <div class="grid g3" id="projGrid"></div>
+ <p class="note" style="margin-top:18px">GitHub buttons will appear on each project once its repository link is added in the page’s PROJECTS list.</p>
+</section>
+
+<section id="contact" class="rv">
+ <h2>Let’s Connect</h2>
+ <div class="contact">
+  <form id="form" novalidate class="card">
+   <label>Name<input name="name" autocomplete="name"><span class="err"></span></label>
+   <label>Email<input name="email" type="email" autocomplete="email"><span class="err"></span></label>
+   <label>Subject<input name="subject"><span class="err"></span></label>
+   <label>Message<textarea name="message" rows="5"></textarea><span class="err"></span></label>
+   <button class="btn" type="submit">Send Message</button>
+   <div id="status" role="status" class="note"></div>
+  </form>
+  <div class="card info">
+   <p><small>Name</small>Pavitra Anjinappa</p>
+   <p><small>Email</small><a data-l="email" href="mailto:pavitraanjinappa06@gmail.com">pavitraanjinappa06@gmail.com</a></p>
+   <p><small>Phone</small><a data-l="phone" href="tel:+916366716116">6366716116</a></p>
+   <p><small>Location</small>Budihal, Nelamangala, Bangalore Rural, Karnataka</p>
+   <p><small>LinkedIn</small><a data-l="linkedin" href="https://www.linkedin.com/in/pavitra-anjinappa" target="_blank" rel="noopener">linkedin.com/in/pavitra-anjinappa</a></p>
+   <p><small>GitHub</small><a data-l="github" href="https://github.com/Pavitra-K06" target="_blank" rel="noopener">github.com/Pavitra-K06</a></p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <strong style="color:var(--text)">Pavitra Anjinappa</strong>
+ <div>Building innovative solutions through technology.</div>
+ <div class="soc">
+  <a data-l="linkedin" href="https://www.linkedin.com/in/pavitra-anjinappa" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.6 4.75 6V21h-4v-4.9c0-1.2 0-2.7-1.7-2.7s-1.9 1.3-1.9 2.6V21h-4z"/></svg></a>
+  <a data-l="github" href="https://github.com/Pavitra-K06" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 00-3.64 22.4c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.1-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg></a>
+ </div>
+ <div>© 2026 Pavitra Anjinappa. All Rights Reserved.</div>
+</footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+/* ---- Easy settings: fill these in when you have them ---- */
+var RESUME_URL = "resume.pdf";
+var PHOTO_URL = "photo.jpg";
+var CERT_URL = "certificate.pdf";
+var DRIVE_URL = "https://1drv.ms/f/c/15cf9dcc3420e399/IgDKgc1-LCgSRb_v6q1CNssuAYCurss8M0mNrcuPl9mzfsM?e=0nbW4c";
+var FORM_ENDPOINT = "";   // paste a Formspree/EmailJS URL here to receive messages directly
+var IMGS = {safety:"project-safety.jpg", recipe:"project-recipe.jpg", robot:"project-robot.jpg"};
+var LINKS = {linkedin:"https://www.linkedin.com/in/pavitra-anjinappa", github:"https://github.com/Pavitra-K06", email:"pavitraanjinappa06@gmail.com", phone:"6366716116"};
+var SKILLS = [
+ ["💬","Programming Languages",["Python","C","JavaScript"]],
+ ["🎨","Frontend Development",["HTML","CSS","React.js","Angular"]],
+ ["⚙️","Backend Development",["Node.js","REST API"]],
+ ["🗄️","Database",["MySQL","MongoDB"]],
+ ["🔬","Core Electronics",["VLSI","Embedded Systems","IoT","Digital Electronics","Circuit Design","Arduino","Embedded C","MATLAB","Microcontrollers"]],
+ ["🧰","Development Tools",["Visual Studio Code","Git","GitHub"]]
+];
+var art = function(inner){return '<svg class="art" viewBox="0 0 400 170" aria-hidden="true"><g fill="none" stroke="#2f8bff" stroke-width="2">'+inner+'</g></svg>'};
+var PROJECTS = [
+ {t:"Women’s Safety Panic Button",d:"An emergency alert system designed to help users send alerts during emergency situations.",tech:[],hi:["Emergency alert mechanism","Safety-focused design","Hardware-based implementation"],gh:"",
+  img:IMGS.safety,alt:"Arduino board with relay, buttons and wires on a blue background"},
+ {t:"Recipe Sharing and Meal Planner Using MERN Stack",d:"A full-stack web application designed to allow users to share recipes and plan their meals through an interactive platform.",tech:["MongoDB","Express.js","React.js","Node.js"],more:"A complete MERN application where users create, share and discover recipes, then plan their daily or weekly meals.",hi:["Recipe sharing","Meal planning","Full-stack application development"],gh:"",
+  img:IMGS.recipe,alt:"Phone showing a gallery of recipe photos"},
+ {t:"Fire Fighting Robot Using IoT and Arduino",d:"An IoT-based firefighting robot designed to detect fire using sensors and activate a water pump to support fire-control operations.",more:"Built on an Arduino Uno. Flame sensors detect fire, DC motors steer the robot toward the source, and a water pump sprays water to control it. Programmed in Embedded C for domestic safety use.",tech:["Arduino","Embedded C","IoT","Flame Sensors","Motor Driver","DC Motors","Water Pump"],hi:["Fire detection","Sensor integration","Automated response","Embedded hardware development"],gh:"",
+  img:IMGS.robot,alt:"Robot chassis with a sensor and wires under purple light"}
+];
+var $=function(s,r){return (r||document).querySelector(s)};
+/* skills */
+$("#skillGrid").innerHTML=SKILLS.map(function(s){return '<div class="card skill"><span class="ic">'+s[0]+'</span><h3>'+s[1]+'</h3>'+s[2].map(function(t){return '<span class="tag">'+t+'</span>'}).join("")+'</div>'}).join("");
+var all=[].concat.apply([],SKILLS.map(function(s){return s[2]}));$("#mq").innerHTML=all.concat(all).map(function(t){return '<span>'+t+'</span>'}).join("");
+function shot(p){return '<div class="shot"><div class="pl"><img src="'+p.img+'" alt="'+p.alt+'" loading="lazy"></div><span class="scan"></span><div class="chips">'+p.hi.slice(0,3).map(function(h,i){return '<span class="fl" style="animation-delay:'+(i*.7)+'s">'+h+'</span>'}).join("")+'</div></div>'}
+/* projects */
+$("#projGrid").innerHTML=PROJECTS.map(function(p,i){
+ return '<article class="card proj">'+shot(p)+'<div class="body"><h3>'+p.t+'</h3><p class="muted" style="margin:0">'+p.d+'</p><div>'+p.tech.map(function(t){return '<span class="tag">'+t+'</span>'}).join("")+'</div><div class="more">'+(p.more?'<p class="muted" style="margin:0 0 6px">'+p.more+'</p>':'')+'<ul class="ck">'+p.hi.map(function(h){return '<li>'+h+'</li>'}).join("")+'</ul>'+((p.drive||DRIVE_URL)?'<a class="btn sm ghost" style="margin-top:10px" href="'+(p.drive||DRIVE_URL)+'" target="_blank" rel="noopener">Open project files</a>':'')+'</div><div style="margin-top:auto;display:flex;gap:10px;flex-wrap:wrap;padding-top:8px"><button class="btn sm" data-i="'+i+'" aria-expanded="false">View Details</button>'+(p.gh?'<a class="btn sm ghost" href="'+p.gh+'" target="_blank" rel="noopener">GitHub</a>':'')+'</div></div></article>'}).join("");
+document.querySelectorAll(".proj .btn[data-i]").forEach(function(b){b.onclick=function(){var c=b.closest(".proj"),o=c.classList.toggle("open");b.textContent=o?"Hide Details":"View Details";b.setAttribute("aria-expanded",o)}});
+/* photo */
+if(PHOTO_URL){$("#avatar").innerHTML='<img src="'+PHOTO_URL+'" alt="Pavitra Anjinappa">'}
+document.querySelectorAll("[data-l]").forEach(function(a){var k=a.dataset.l,v=LINKS[k];a.href=k==="email"?"mailto:"+v:k==="phone"?"tel:+91"+v:v;if(k==="email"||k==="phone")a.textContent=v});
+var cb=$("#cert");if(CERT_URL){cb.href=CERT_URL;cb.target="_blank";cb.rel="noopener"}else cb.remove();
+/* typed role */
+var roles=["Electronics & Communication Engineer","Full Stack Developer","Embedded Systems Enthusiast"],ri=0,ci=0,del=false,tp=$("#typed");
+(function tick(){var w=roles[ri];tp.textContent=w.slice(0,ci);if(!del&&ci<w.length){ci++;setTimeout(tick,55)}else if(!del){del=true;setTimeout(tick,1500)}else if(ci>0){ci--;setTimeout(tick,28)}else{del=false;ri=(ri+1)%roles.length;setTimeout(tick,300)}})();
+/* nav */
+var menu=$("#menu"),links=$("#links");
+menu.onclick=function(){var o=links.classList.toggle("open");menu.setAttribute("aria-expanded",o)};
+links.addEventListener("click",function(e){if(e.target.tagName==="A"){links.classList.remove("open");menu.setAttribute("aria-expanded","false")}});
+var secs=document.querySelectorAll("section[id]"),navA=document.querySelectorAll(".links a:not(.btn)"),topB=$("#top");
+addEventListener("scroll",function(){var y=scrollY+140,cur="home";secs.forEach(function(s){if(s.offsetTop<=y)cur=s.id});navA.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+cur)});topB.classList.toggle("on",scrollY>600)},{passive:true});
+topB.onclick=function(){scrollTo({top:0,behavior:"smooth"})};
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+/* resume */
+$("#resume").onclick=function(e){if(!RESUME_URL){e.preventDefault();alert_("Resume download works in the hosted or VS Code version with resume.pdf beside the page. Use the contact form to request it.")}else{this.href=RESUME_URL;this.download="Pavitra_Anjinappa_Resume.pdf"}};
+function alert_(m){var s=$("#status");s.textContent=m;$("#contact").scrollIntoView({behavior:"smooth"})}
+/* form */
+var f=$("#form");
+f.addEventListener("submit",function(e){
+ e.preventDefault();var d=Object.fromEntries(new FormData(f)),ok=true;
+ var rules={name:function(v){return v.trim().length>=2||"Enter your name."},email:function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)||"Enter a valid email address."},subject:function(v){return v.trim().length>=3||"Enter a subject."},message:function(v){return v.trim().length>=10||"Write at least 10 characters."}};
+ Object.keys(rules).forEach(function(k){var r=rules[k](d[k]),el=f.elements[k].parentNode.querySelector(".err");el.textContent=r===true?"":r;if(r!==true)ok=false});
+ if(!ok)return;var st=$("#status");
+ if(FORM_ENDPOINT){st.textContent="Sending…";fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;st.textContent="Message sent. Thank you!";f.reset()}).catch(function(){st.textContent="Could not send. Please email "+LINKS.email+" directly."})}
+ else{location.href="mailto:"+LINKS.email+"?subject="+encodeURIComponent(d.subject)+"&body="+encodeURIComponent(d.message+"\n\nFrom: "+d.name+" ("+d.email+")");st.textContent="Opening your email app with the message ready to send."}
+});
+/* boot terminal */
+var BOOT=["> booting pavitra.portfolio ...","> loading module: hardware ........ [OK]","> loading module: software ........ [OK]","> linking circuits to code ........ [OK]","> access granted _"],bi=0,bt=$("#boot");
+(function nx(){if(bi<BOOT.length){bt.textContent+=BOOT[bi++]+"\n";setTimeout(nx,230)}})();
+/* matrix rain, cursor glow + crosshair, 3D tilt, glitch, decrypt headings */
+(function(){var rm=matchMedia("(prefers-reduced-motion:reduce)").matches,hv=matchMedia("(hover:hover)").matches,m={x:-999,y:-999},c=$("#fx"),x=c.getContext("2d"),P=[],W,H;
+function sz(){W=c.width=innerWidth;H=c.height=innerHeight;P=[];for(var i=0;i<Math.min(80,W/16);i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35})}
+sz();addEventListener("resize",sz);
+function web(){x.clearRect(0,0,W,H);P.forEach(function(p,i){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;x.fillStyle="rgba(0,255,157,.75)";x.beginPath();x.arc(p.x,p.y,1.7,0,6.3);x.fill();
+ for(var j=i+1;j<P.length;j++){var q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<140){x.strokeStyle="rgba(0,255,157,"+(.26*(1-d/140))+")";x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
+ var dm=Math.hypot(p.x-m.x,p.y-m.y);if(dm<180){x.strokeStyle="rgba(182,255,59,"+(.55*(1-dm/180))+")";x.beginPath();x.moveTo(p.x,p.y);x.lineTo(m.x,m.y);x.stroke()}});
+ if(!rm)requestAnimationFrame(web)}
+web();
+var g=$("#glow"),xh=$("#xh"),tx=0,ty=0,cx=0,cy=0;
+addEventListener("mousemove",function(e){m.x=e.clientX;m.y=e.clientY;tx=e.clientX;ty=e.clientY;g.style.transform="translate("+tx+"px,"+ty+"px)"},{passive:true});
+if(hv&&!rm){(function lp(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;xh.style.transform="translate("+cx+"px,"+cy+"px)";requestAnimationFrame(lp)})();document.addEventListener("mouseover",function(e){xh.classList.toggle("big",!!e.target.closest("a,button,input,textarea,.proj"))})}else xh.style.display="none";
+document.querySelectorAll(".proj").forEach(function(el){el.addEventListener("mousemove",function(e){if(rm)return;var r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;el.style.setProperty("--px",px);el.style.setProperty("--py",py);el.style.transform="perspective(800px) rotateX("+(-py*7)+"deg) rotateY("+(px*9)+"deg) translateY(-4px)"});el.addEventListener("mouseleave",function(){el.style.transform="";el.style.setProperty("--px",0);el.style.setProperty("--py",0)})});
+var h1=$("h1");h1.setAttribute("data-text",h1.textContent);
+function scr(el){var t=el.dataset.t||(el.dataset.t=el.textContent),n=0,ch="01#$%&@<>/{}[]";clearInterval(el._t);el._t=setInterval(function(){el.textContent=t.split("").map(function(c,i){return c===" "?" ":(i<n?c:ch[Math.floor(Math.random()*ch.length)])}).join("");if(n>=t.length){clearInterval(el._t);el.textContent=t}n+=.8},30)}
+if(!rm){var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){scr(e.target);so.unobserve(e.target)}})},{threshold:.6});document.querySelectorAll("h2").forEach(function(h){so.observe(h)})}
+})();
+addEventListener("load",function(){setTimeout(function(){$("#loader").classList.add("off")},1500)});
+</script>
+</body>
+</html>
